@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BALAJI - Frontend Developer</title>
+    <link rel="stylesheet" herf="D:\alienx\pro.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background-color: #fff;
+        color: #333;
+      }
+      .one {
+        height: 300px;
+        width: 200px;
+        transition: 3s;
+      }
+      .one:hover {
+        cursor: pointer;
+        border-color: black, 2px, solid;
+        transition: 1s;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px 10%;
+        background-color: #fff;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #6a00ff;
+      }
+
+      nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+      }
+
+      .cta-button {
+        background-color: #6a00ff;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 60px 10%;
+      }
+
+      .hero-text {
+        max-width: 50%;
+      }
+
+      .hero-text h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+      }
+
+      .hero-text h1 span {
+        color: #6a00ff;
+      }
+
+      .hero-text p {
+        font-size: 18px;
+        margin: 20px 0;
+        color: #555;
+      }
+
+      .hero-buttons a {
+        margin-right: 15px;
+        padding: 12px 24px;
+        border-radius: 5px;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .hire-btn {
+        background-color: #6a00ff;
+        color: white;
+      }
+
+      .portfolio-btn {
+        border: 2px solid #6a00ff;
+        color: #6a00ff;
+      }
+
+      .hero-image img {
+        max-width: 400px;
+        border-radius: 10px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        color: #999;
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          flex-direction: column-reverse;
+          text-align: center;
+        }
+
+        .hero-text,
+        .hero-image {
+          max-width: 100%;
+        }
+
+        .hero-image img {
+          max-width: 90%;
+          margin-top: 30px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">Balaji.</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+      </nav>
+      <a href="#" class="cta-button">Let’s Talk</a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Hi, I'm <span> Balaji </span></h1>
+        <h2>Frontend Developer</h2>
+        <p>
+          I specialize in building responsive and engaging web interfaces using
+          modern technologies. Let's build something great together!
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="hire-btn">Hire Me</a>
+          <a href="#" class="portfolio-btn">See Projects</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img class="one" src="balaji.jpg" />
+        <!-- Replace profile.jpg with your actual image file name -->
+      </div>
+
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Blog</a>
+        <a href="mailto:grbalaji959@gmail.com">Email</a>
+        <!-- ✅ Email link -->
+        <a
+          href="https://https://www.linkedin.com/in/balaji-g-r-9869a7321/"
+          target="_blank"
+          >LinkedIn</a
+        >
+        <!-- ✅ LinkedIn link -->
+      </nav>
+      <a href="mailto:grbalaji959@gmail.com" class="cta-button">Let’s Talk</a>
+      <!-- ✅ CTA links to email -->
+    </section>
+
+    <footer>&copy; 2025 Balaji . All rights reserved.</footer>
+  </body>
+</html>
